@@ -5,9 +5,11 @@ First of all, thanks for using this Source Code, it was and is a ton of work to 
 That's why I'm asking everyone to [**donate a little bit of money**](https://donate.milrato.dev) or if that's not possible, then join my [Discord Server](https://discord.gg/milrato)!
 
 # Installation Guide 🔥
-  
+
+## Hosting Requirements
+
 <details>
-  <summary>## Hosting Requirements</summary>
+  <summary>Click to expand</summary>
 
   * [nodejs](https://nodejs.org) version 16.6 or higher, i recommend the latest STABLE version
   * [python](https://python.org) version 3.8 or higher, to install the database `enmap` (better-sqlite3)
@@ -17,16 +19,21 @@ That's why I'm asking everyone to [**donate a little bit of money**](https://don
 
 </details>
 
+## Bot Requirements
+
 <details>
-  <summary>## Bot Requirements</summary>
+  <summary>Click to expand</summary>
 
    1. Download the [Source Code]()
      * either by: `git clone https://github.com/Tomato6966/Multipurpose-discord-bot`
      * or by downloading it as a zip from the releases or a branch
   
 </details>
+
+## Music Requirements
+
 <details>
-  <summary>## Music Requirements</summary>
+  <summary>Click to expand</summary>
 
   *To have your Bot able to play music, you need to connect it to a lavalink Station!*
   *There are many public ones out there for example lavalink.eu*
