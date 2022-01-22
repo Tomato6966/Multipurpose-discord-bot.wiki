@@ -13,7 +13,15 @@ That's why I'm asking everyone to [**donate a little bit of money**](https://don
 
 ## You can't install because u get something like this:
 
-![image](https://imgur.com/CyzQvU5.png)
+<img src="https://imgur.com/CyzQvU5.png" style="width: 50%">
 
-[Check this Tutorial Video](https://www.youtube.com/watch?v=ugMq1GvSUPE) on how to install **nodejs** Right!
-(Don't forget to ticket "Install essentials")
+**POSSIBLE SOLUTIONS:**
+
+* Make sure to have nodejs installed __correctly!__ [Check this Tutorial Video](https://www.youtube.com/watch?v=ugMq1GvSUPE) on how to install **nodejs** Right! (Don't forget to ticket "Install essentials")
+
+* Don't forget to install [python](https://python.org)
+
+* Clear Cache and retry: `npm cache clean --force`
+
+* delete `node_modules` and do this: `npm i --python=python2.7 --save` / `npm i --save`
+
