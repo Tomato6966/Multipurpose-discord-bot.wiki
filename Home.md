@@ -13,7 +13,7 @@ That's why I'm asking everyone to [**donate a little bit of money**](https://don
 
 ## You can't install because u get something like this:
 
-<img src="https://imgur.com/CyzQvU5.png" style="width:30px;height:50px;" />
+<img src="https://imgur.com/CyzQvU5.png" style="width:30%;" />
 
 **POSSIBLE SOLUTIONS:**
 
