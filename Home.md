@@ -13,7 +13,7 @@ That's why I'm asking everyone to [**donate a little bit of money**](https://don
 
 ## You can't install because u get something like this:
 
-[!image](https://imgur.com/CyzQvU5.png)
+![image](https://imgur.com/CyzQvU5.png)
 
 [Check this Tutorial Video](https://www.youtube.com/watch?v=ugMq1GvSUPE) on how to install **nodejs** Right!
 (Don't forget to ticket "Install essentials")
