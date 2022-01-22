@@ -12,8 +12,8 @@ That's why I'm asking everyone to [**donate a little bit of money**](https://don
 # FAQ
 
 ## You can't install because u get something like this:
-<html><body>
-<img src="https://imgur.com/CyzQvU5.png" style="width:30%;" /></body></html>
+
+<img src="https://imgur.com/CyzQvU5.png" style="width:30%;" />
 
 **POSSIBLE SOLUTIONS:**
 
