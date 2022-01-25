@@ -11,6 +11,12 @@ That's why I'm asking everyone to [**donate a little bit of money**](https://don
 
 # FAQ
 
+## Having Problems at `npm install` especially `npm install enmap`? 
+
+Check out the [INSTALLATION GUIDE](https://enmap.evie.dev/install/) pre-requirements of enmap!
+
+> That's why you need python
+
 ## You can't install because u get something like this:
 
 <img src="https://imgur.com/CyzQvU5.png" style="width:30%;" />
