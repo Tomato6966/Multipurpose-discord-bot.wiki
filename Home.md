@@ -14,7 +14,7 @@ That's why I'm asking everyone to [**donate a little bit of money**](https://don
 > In here you may find a Problem, or issue from of your Bot, to be able to fix it without asking for help!
 > Read it first before you open a issue
 
-## Problems during the Installation
+## 📥 Problems during the **__Installation__**
 <details>
   <summary>Click to view Possible Solutions and Problems - Scenarios!</summary>
   
@@ -43,7 +43,7 @@ Check out the [INSTALLATION GUIDE](https://enmap.evie.dev/install/) pre-requirem
 
 </details>
 
-## Problems during the Starting-Process
+## 💾 Problems during the **__Starting-Process__**
 <details>
   <summary>Click to view Possible Solutions and Problems - Scenarios!</summary>
   
