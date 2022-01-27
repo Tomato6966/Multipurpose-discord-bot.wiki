@@ -11,13 +11,22 @@ That's why I'm asking everyone to [**donate a little bit of money**](https://don
 
 # FAQ
 
-## Having Problems at `npm install` especially `npm install enmap`? 
+> In here you may find a Problem, or issue from of your Bot, to be able to fix it without asking for help!
+> Read it first before you open a issue
+
+## Problems during the Installation
+<details>
+  <summary>Click to view Possible Solutions and Problems - Scenarios!</summary>
+  
+  
+### Having Problems at `npm install` especially `npm install enmap`? 
 
 Check out the [INSTALLATION GUIDE](https://enmap.evie.dev/install/) pre-requirements of enmap!
 
 > That's why you need python
 
-## You can't install because u get something like this:
+
+### You can't install because u get something like this:
 
 <img src="https://imgur.com/CyzQvU5.png" style="width:30%;" />
 
@@ -31,3 +40,18 @@ Check out the [INSTALLATION GUIDE](https://enmap.evie.dev/install/) pre-requirem
 
 * delete `node_modules` and do this: `npm i --python=python2.7 --save` / `npm i --save`
 
+
+</details>
+
+## Problems during the Starting-Process
+<details>
+  <summary>Click to view Possible Solutions and Problems - Scenarios!</summary>
+  
+### Getting this Error? 
+<img src="https://imgur.com/mZKrUYJ">
+
+</details>
+
+
+## **None of those could help?**
+> Then make sure to open an [ISSUE](https://github.com/Tomato6966/Multipurpose-discord-bot/issues/new/choose) and list all DETAILS below!
