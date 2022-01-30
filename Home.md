@@ -48,8 +48,67 @@ Check out the [INSTALLATION GUIDE](https://enmap.evie.dev/install/) pre-requirem
   <summary>Click to view Possible Solutions and Problems - Scenarios!</summary>
   
 ### Getting this Error? 
-<img src="https://imgur.com/mZKrUYJ">
+<img src="https://imgur.com/mZKrUYJ.png">
 
+  *To have your Bot able to play music, you need to connect it to a lavalink Station!*
+  *There are many public ones out there for example lavalink.eu*
+  An example for a public configuration will be listed down below
+   
+  1. Make sure `Java 11` is installed on your System!
+     * [Click here for a Download for **Linux**](https://github.com/Tomato6966/Debian-Cheat-Sheet-Setup/wiki/3.5.2-java-11)
+     * [Click here for a Download for **Windows**](https://downloads.milrato.eu/windows/java/jdk-11.0.11.exe) ​
+  2. Download [Lavalink.jar](https://github.com/freyacodes/Lavalink/releases/download/3.4/Lavalink.jar)
+     * here is a direct link: https://github.com/freyacodes/Lavalink/releases/download/3.4/Lavalink.jar
+     * if you are on linux do this: `wget https://github.com/freyacodes/Lavalink/releases/download/3.4/Lavalink.jar` (prep: `apt-get install -y wget`)
+  3. Download [application.yml](https://cdn.discordapp.com/attachments/734517910025928765/934084553751015475/application.yml)
+     * Download my example, it's the configuration for the lavalink.jar file!
+  4. Now put application.yml and Lavalink.jar in the same folder and start it
+     * To start lavalink type: `java -jar Lavalink.jar`
+     * Make sure to keep your terminal Open!
+     * If you want to use something like `npm i -g pm2` to host it without keeping your terminal open type: `pm2 start java -- -jar Lavalink.jar`
+  5. The settings like **password** in application.yml and **port** must be provided in the `botconfig/config.json` of the Bot
+     * If you used the default settings, than no adjust ments are needed and it should look like this: 
+     ```json
+     {
+        "clientsettings": {
+            "nodes": [
+                {
+                    "host": "localhost",
+                    "port": 2333,
+                    "password": "youshallnotpass"
+                }
+            ]
+        }
+     }
+     ```
+  6. You don't want to host your own Lavalink?
+     * then use something like this: 
+     ```json
+     {
+        "clientsettings": {
+            "nodes": [
+                {
+                    "host": "node01.lavalink.eu",
+                    "port": 2333,
+                    "password": "Raccoon"
+                }
+            ]
+        }
+     }
+     ```
+</details>
+
+## 🎶 Music/Audio/Sound(-Board) Problems
+<details>
+  <summary>Click to view Possible Solutions and Problems - Scenarios!</summary>
+
+### Getting this Error?
+<img src="https://imgur.com/ot3uRfG.png">
+
+Install [ffmpeg](https://ffmpeg.org) or execute the following Command and restart the bot!
+```
+npm i ffmpeg-static
+```
 </details>
 
 
