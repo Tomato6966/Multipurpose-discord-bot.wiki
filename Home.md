@@ -43,7 +43,7 @@ Check out the [INSTALLATION GUIDE](https://enmap.evie.dev/install/) pre-requirem
 
 </details>
 
-## 💾 Problems during the **__Starting-Process__**
+## 💾 Problems during the **__Starting-Process__** (node-reconnecting etc.)
 <details>
   <summary>Click to view Possible Solutions and Problems - Scenarios!</summary>
   
